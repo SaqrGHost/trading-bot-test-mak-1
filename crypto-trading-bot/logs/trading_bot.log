@@ -1,0 +1,221 @@
+2025-09-04 16:38:21 | INFO     | utils.logger:107 | 🔧 Logging system initialized
+2025-09-04 16:38:21 | INFO     | utils.logger:108 | 📁 Log file: logs/trading_bot.log
+2025-09-04 16:38:21 | INFO     | utils.logger:109 | 📊 Log level: INFO
+2025-09-04 16:38:21 | INFO     | __main__:29 | 🚀 Starting Crypto Trading Bot...
+2025-09-04 16:38:24 | INFO     | database.db_manager:50 | ✅ Database initialized successfully
+2025-09-04 16:38:24 | INFO     | __main__:46 | ✅ Database initialized
+2025-09-04 16:38:24 | INFO     | __main__:50 | ✅ Telegram bot initialized
+2025-09-04 16:38:24 | INFO     | bot.telegram_bot:170 | 🚀 Starting Telegram bot...
+2025-09-04 16:38:24 | WARNING  | bot.telegram_bot:331 | Failed to send startup notification to 5461575466: 'NoneType' object has no attribute 'bot'
+2025-09-04 16:38:24 | WARNING  | bot.telegram_bot:331 | Failed to send startup notification to 1160513932: 'NoneType' object has no attribute 'bot'
+2025-09-04 16:38:24 | ERROR    | bot.telegram_bot:193 | ❌ Error starting Telegram bot: 'NoneType' object has no attribute 'initialize'
+2025-09-04 16:38:24 | INFO     | bot.telegram_bot:204 | 🛑 Stopping Telegram bot...
+2025-09-04 16:38:24 | INFO     | bot.telegram_bot:224 | ✅ Telegram bot stopped successfully
+2025-09-04 16:38:24 | ERROR    | __main__:58 | ❌ Fatal error: 'NoneType' object has no attribute 'initialize'
+2025-09-04 16:38:24 | INFO     | __main__:61 | 👋 Crypto Trading Bot stopped
+2025-09-04 16:43:24 | INFO     | utils.logger:107 | 🔧 Logging system initialized
+2025-09-04 16:43:24 | INFO     | utils.logger:108 | 📁 Log file: logs/trading_bot.log
+2025-09-04 16:43:24 | INFO     | utils.logger:109 | 📊 Log level: INFO
+2025-09-04 16:43:24 | INFO     | __main__:29 | 🚀 Starting Crypto Trading Bot...
+2025-09-04 16:43:24 | INFO     | database.db_manager:50 | ✅ Database initialized successfully
+2025-09-04 16:43:24 | INFO     | __main__:46 | ✅ Database initialized
+2025-09-04 16:43:24 | INFO     | __main__:50 | ✅ Telegram bot initialized
+2025-09-04 16:43:24 | INFO     | bot.telegram_bot:170 | 🚀 Starting Telegram bot...
+2025-09-04 16:43:24 | WARNING  | bot.telegram_bot:331 | Failed to send startup notification to 5461575466: 'NoneType' object has no attribute 'bot'
+2025-09-04 16:43:24 | WARNING  | bot.telegram_bot:331 | Failed to send startup notification to 1160513932: 'NoneType' object has no attribute 'bot'
+2025-09-04 16:43:24 | ERROR    | bot.telegram_bot:193 | ❌ Error starting Telegram bot: 'NoneType' object has no attribute 'initialize'
+2025-09-04 16:43:24 | INFO     | bot.telegram_bot:204 | 🛑 Stopping Telegram bot...
+2025-09-04 16:43:24 | INFO     | bot.telegram_bot:224 | ✅ Telegram bot stopped successfully
+2025-09-04 16:43:24 | ERROR    | __main__:58 | ❌ Fatal error: 'NoneType' object has no attribute 'initialize'
+2025-09-04 16:43:24 | INFO     | __main__:61 | 👋 Crypto Trading Bot stopped
+2025-09-04 16:59:25 | INFO     | utils.logger:107 | 🔧 Logging system initialized
+2025-09-04 16:59:25 | INFO     | utils.logger:108 | 📁 Log file: logs/trading_bot.log
+2025-09-04 16:59:25 | INFO     | utils.logger:109 | 📊 Log level: INFO
+2025-09-04 16:59:25 | INFO     | __main__:29 | 🚀 Starting Crypto Trading Bot...
+2025-09-04 16:59:26 | INFO     | database.db_manager:50 | ✅ Database initialized successfully
+2025-09-04 16:59:26 | INFO     | __main__:46 | ✅ Database initialized
+2025-09-04 16:59:26 | INFO     | __main__:50 | ✅ Telegram bot initialized
+2025-09-04 16:59:26 | INFO     | bot.telegram_bot:170 | 🚀 Starting Telegram bot...
+2025-09-04 16:59:26 | WARNING  | bot.telegram_bot:331 | Failed to send startup notification to 5461575466: 'NoneType' object has no attribute 'bot'
+2025-09-04 16:59:26 | WARNING  | bot.telegram_bot:331 | Failed to send startup notification to 1160513932: 'NoneType' object has no attribute 'bot'
+2025-09-04 16:59:26 | ERROR    | bot.telegram_bot:193 | ❌ Error starting Telegram bot: 'NoneType' object has no attribute 'initialize'
+2025-09-04 16:59:26 | INFO     | bot.telegram_bot:204 | 🛑 Stopping Telegram bot...
+2025-09-04 16:59:26 | INFO     | bot.telegram_bot:224 | ✅ Telegram bot stopped successfully
+2025-09-04 16:59:26 | ERROR    | __main__:58 | ❌ Fatal error: 'NoneType' object has no attribute 'initialize'
+2025-09-04 16:59:26 | INFO     | __main__:61 | 👋 Crypto Trading Bot stopped
+2025-09-04 17:04:06 | INFO     | utils.logger:107 | 🔧 Logging system initialized
+2025-09-04 17:04:06 | INFO     | utils.logger:108 | 📁 Log file: logs/trading_bot.log
+2025-09-04 17:04:06 | INFO     | utils.logger:109 | 📊 Log level: INFO
+2025-09-04 17:04:06 | INFO     | database.db_manager:50 | ✅ Database initialized successfully
+2025-09-04 17:04:09 | INFO     | httpx:1740 | HTTP Request: POST https://api.telegram.org/bot7568299852:AAFKtlf_5KAtzIztsQOcnoVWw7Z4ZWO-YPs/getMe "HTTP/1.1 200 OK"
+2025-09-04 17:04:12 | INFO     | bot.telegram_bot:51 | 🔧 Initializing Telegram bot...
+2025-09-04 17:04:13 | ERROR    | trading.binance_client:84 | ❌ Failed to initialize Binance client: Cannot connect to host testnet.binance.vision:443 ssl:True [SSLCertVerificationError: (5, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)')]
+2025-09-04 17:04:13 | ERROR    | bot.telegram_bot:61 | ❌ Failed to initialize Binance client
+2025-09-04 17:12:15 | INFO     | utils.logger:107 | 🔧 Logging system initialized
+2025-09-04 17:12:15 | INFO     | utils.logger:108 | 📁 Log file: logs/trading_bot.log
+2025-09-04 17:12:15 | INFO     | utils.logger:109 | 📊 Log level: INFO
+2025-09-04 17:12:15 | INFO     | database.db_manager:50 | ✅ Database initialized successfully
+2025-09-04 17:12:17 | INFO     | httpx:1740 | HTTP Request: POST https://api.telegram.org/bot7568299852:AAFKtlf_5KAtzIztsQOcnoVWw7Z4ZWO-YPs/getMe "HTTP/1.1 200 OK"
+2025-09-04 17:12:19 | INFO     | bot.telegram_bot:51 | 🔧 Initializing Telegram bot...
+2025-09-04 17:12:21 | ERROR    | trading.binance_client:84 | ❌ Failed to initialize Binance client: Cannot connect to host testnet.binance.vision:443 ssl:True [SSLCertVerificationError: (5, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)')]
+2025-09-04 17:12:21 | ERROR    | bot.telegram_bot:61 | ❌ Failed to initialize Binance client
+2025-09-04 17:24:59 | INFO     | utils.logger:107 | 🔧 Logging system initialized
+2025-09-04 17:24:59 | INFO     | utils.logger:108 | 📁 Log file: logs/trading_bot.log
+2025-09-04 17:24:59 | INFO     | utils.logger:109 | 📊 Log level: INFO
+2025-09-04 17:24:59 | INFO     | __main__:29 | 🚀 Starting Crypto Trading Bot...
+2025-09-04 17:24:59 | INFO     | database.db_manager:50 | ✅ Database initialized successfully
+2025-09-04 17:24:59 | INFO     | __main__:46 | ✅ Database initialized
+2025-09-04 17:24:59 | INFO     | __main__:50 | ✅ Telegram bot initialized
+2025-09-04 17:24:59 | INFO     | bot.telegram_bot:170 | 🚀 Starting Telegram bot...
+2025-09-04 17:24:59 | WARNING  | bot.telegram_bot:331 | Failed to send startup notification to 5461575466: 'NoneType' object has no attribute 'bot'
+2025-09-04 17:24:59 | WARNING  | bot.telegram_bot:331 | Failed to send startup notification to 1160513932: 'NoneType' object has no attribute 'bot'
+2025-09-04 17:24:59 | ERROR    | bot.telegram_bot:193 | ❌ Error starting Telegram bot: 'NoneType' object has no attribute 'initialize'
+2025-09-04 17:24:59 | INFO     | bot.telegram_bot:204 | 🛑 Stopping Telegram bot...
+2025-09-04 17:24:59 | INFO     | bot.telegram_bot:224 | ✅ Telegram bot stopped successfully
+2025-09-04 17:24:59 | ERROR    | __main__:58 | ❌ Fatal error: 'NoneType' object has no attribute 'initialize'
+2025-09-04 17:24:59 | INFO     | __main__:61 | 👋 Crypto Trading Bot stopped
+2025-09-04 18:14:35 | INFO     | utils.logger:107 | 🔧 Logging system initialized
+2025-09-04 18:14:35 | INFO     | utils.logger:108 | 📁 Log file: logs/trading_bot.log
+2025-09-04 18:14:35 | INFO     | utils.logger:109 | 📊 Log level: INFO
+2025-09-04 18:14:35 | INFO     | __main__:29 | 🚀 Starting Crypto Trading Bot...
+2025-09-04 18:14:35 | INFO     | database.db_manager:50 | ✅ Database initialized successfully
+2025-09-04 18:14:35 | INFO     | __main__:46 | ✅ Database initialized
+2025-09-04 18:14:35 | INFO     | __main__:50 | ✅ Telegram bot instance created
+2025-09-04 18:14:35 | INFO     | bot.telegram_bot:51 | 🔧 Initializing Telegram bot...
+2025-09-04 18:14:38 | ERROR    | trading.binance_client:84 | ❌ Failed to initialize Binance client: Cannot connect to host testnet.binance.vision:443 ssl:True [SSLCertVerificationError: (5, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)')]
+2025-09-04 18:14:38 | ERROR    | bot.telegram_bot:61 | ❌ Failed to initialize Binance client
+2025-09-04 18:14:38 | ERROR    | __main__:54 | ❌ Failed to initialize Telegram bot
+2025-09-04 18:14:38 | INFO     | __main__:69 | 👋 Crypto Trading Bot stopped
+2025-09-04 18:15:03 | INFO     | utils.logger:107 | 🔧 Logging system initialized
+2025-09-04 18:15:03 | INFO     | utils.logger:108 | 📁 Log file: logs/trading_bot.log
+2025-09-04 18:15:03 | INFO     | utils.logger:109 | 📊 Log level: INFO
+2025-09-04 18:15:03 | INFO     | database.db_manager:50 | ✅ Database initialized successfully
+2025-09-04 18:15:05 | INFO     | httpx:1740 | HTTP Request: POST https://api.telegram.org/bot7568299852:AAFKtlf_5KAtzIztsQOcnoVWw7Z4ZWO-YPs/getMe "HTTP/1.1 200 OK"
+2025-09-04 18:15:07 | INFO     | bot.telegram_bot:51 | 🔧 Initializing Telegram bot...
+2025-09-04 18:15:09 | ERROR    | trading.binance_client:84 | ❌ Failed to initialize Binance client: Cannot connect to host testnet.binance.vision:443 ssl:True [SSLCertVerificationError: (5, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)')]
+2025-09-04 18:15:09 | ERROR    | bot.telegram_bot:61 | ❌ Failed to initialize Binance client
+2025-09-04 18:18:58 | INFO     | utils.logger:107 | 🔧 Logging system initialized
+2025-09-04 18:18:58 | INFO     | utils.logger:108 | 📁 Log file: logs/trading_bot.log
+2025-09-04 18:18:58 | INFO     | utils.logger:109 | 📊 Log level: INFO
+2025-09-04 18:18:58 | INFO     | __main__:29 | 🚀 Starting Crypto Trading Bot...
+2025-09-04 18:18:59 | INFO     | database.db_manager:50 | ✅ Database initialized successfully
+2025-09-04 18:18:59 | INFO     | __main__:46 | ✅ Database initialized
+2025-09-04 18:18:59 | INFO     | __main__:50 | ✅ Telegram bot instance created
+2025-09-04 18:18:59 | INFO     | bot.telegram_bot:51 | 🔧 Initializing Telegram bot...
+2025-09-04 18:19:01 | INFO     | trading.binance_client:95 | ✅ Binance sync client connected
+2025-09-04 18:19:01 | WARNING  | trading.binance_client:121 | ⚠️ Async client creation failed, using sync only: verify_ssl, ssl_context, fingerprint and ssl parameters are mutually exclusive
+2025-09-04 18:19:02 | INFO     | trading.binance_client:129 | ✅ Binance client initialized (Testnet)
+2025-09-04 18:19:03 | INFO     | trading.binance_client:231 | ✅ Loaded info for 1467 symbols
+2025-09-04 18:19:03 | INFO     | trading.scalping_strategy:55 | 🔧 Initializing scalping strategy...
+2025-09-04 18:19:03 | INFO     | trading.scalping_strategy:81 | 📊 Loading initial market data...
+2025-09-04 18:19:15 | ERROR    | trading.binance_client:346 | Binance API error getting klines for MATICUSDT: APIError(code=-1121): Invalid symbol.
+2025-09-04 18:19:16 | ERROR    | trading.binance_client:346 | Binance API error getting klines for MATICUSDT: APIError(code=-1121): Invalid symbol.
+2025-09-04 18:19:17 | ERROR    | trading.binance_client:346 | Binance API error getting klines for MATICUSDT: APIError(code=-1121): Invalid symbol.
+2025-09-04 18:19:20 | INFO     | trading.scalping_strategy:94 | ✅ Loaded initial data for 10 symbols
+2025-09-04 18:19:20 | INFO     | trading.scalping_strategy:132 | 📈 Loaded 0 active positions
+2025-09-04 18:19:20 | INFO     | trading.scalping_strategy:72 | ✅ Scalping strategy initialized successfully
+2025-09-04 18:19:20 | ERROR    | bot.telegram_bot:100 | ❌ Failed to initialize Telegram bot: Only timezones from the pytz library are supported
+2025-09-04 18:19:20 | ERROR    | __main__:54 | ❌ Failed to initialize Telegram bot
+2025-09-04 18:19:20 | INFO     | __main__:69 | 👋 Crypto Trading Bot stopped
+2025-09-04 18:19:45 | INFO     | utils.logger:107 | 🔧 Logging system initialized
+2025-09-04 18:19:45 | INFO     | utils.logger:108 | 📁 Log file: logs/trading_bot.log
+2025-09-04 18:19:45 | INFO     | utils.logger:109 | 📊 Log level: INFO
+2025-09-04 18:19:45 | INFO     | __main__:29 | 🚀 Starting Crypto Trading Bot...
+2025-09-04 18:19:45 | INFO     | database.db_manager:50 | ✅ Database initialized successfully
+2025-09-04 18:19:45 | INFO     | __main__:46 | ✅ Database initialized
+2025-09-04 18:19:45 | INFO     | __main__:50 | ✅ Telegram bot instance created
+2025-09-04 18:19:45 | INFO     | bot.telegram_bot:51 | 🔧 Initializing Telegram bot...
+2025-09-04 18:19:46 | INFO     | trading.binance_client:95 | ✅ Binance sync client connected
+2025-09-04 18:19:46 | WARNING  | trading.binance_client:121 | ⚠️ Async client creation failed, using sync only: verify_ssl, ssl_context, fingerprint and ssl parameters are mutually exclusive
+2025-09-04 18:19:47 | INFO     | trading.binance_client:129 | ✅ Binance client initialized (Testnet)
+2025-09-04 18:19:48 | INFO     | trading.binance_client:231 | ✅ Loaded info for 1467 symbols
+2025-09-04 18:19:48 | INFO     | trading.scalping_strategy:55 | 🔧 Initializing scalping strategy...
+2025-09-04 18:19:48 | INFO     | trading.scalping_strategy:81 | 📊 Loading initial market data...
+2025-09-04 18:20:02 | ERROR    | trading.binance_client:346 | Binance API error getting klines for MATICUSDT: APIError(code=-1121): Invalid symbol.
+2025-09-04 18:20:06 | ERROR    | trading.binance_client:346 | Binance API error getting klines for MATICUSDT: APIError(code=-1121): Invalid symbol.
+2025-09-04 18:20:06 | ERROR    | trading.binance_client:346 | Binance API error getting klines for MATICUSDT: APIError(code=-1121): Invalid symbol.
+2025-09-04 18:20:11 | INFO     | trading.scalping_strategy:94 | ✅ Loaded initial data for 10 symbols
+2025-09-04 18:20:11 | INFO     | trading.scalping_strategy:132 | 📈 Loaded 0 active positions
+2025-09-04 18:20:11 | INFO     | trading.scalping_strategy:72 | ✅ Scalping strategy initialized successfully
+2025-09-04 18:20:11 | ERROR    | bot.telegram_bot:100 | ❌ Failed to initialize Telegram bot: Only timezones from the pytz library are supported
+2025-09-04 18:20:11 | ERROR    | __main__:54 | ❌ Failed to initialize Telegram bot
+2025-09-04 18:20:11 | INFO     | __main__:69 | 👋 Crypto Trading Bot stopped
+2025-09-04 18:20:21 | INFO     | utils.logger:107 | 🔧 Logging system initialized
+2025-09-04 18:20:21 | INFO     | utils.logger:108 | 📁 Log file: logs/trading_bot.log
+2025-09-04 18:20:21 | INFO     | utils.logger:109 | 📊 Log level: INFO
+2025-09-04 18:20:21 | INFO     | database.db_manager:50 | ✅ Database initialized successfully
+2025-09-04 18:20:22 | INFO     | httpx:1740 | HTTP Request: POST https://api.telegram.org/bot7568299852:AAFKtlf_5KAtzIztsQOcnoVWw7Z4ZWO-YPs/getMe "HTTP/1.1 200 OK"
+2025-09-04 18:20:25 | INFO     | bot.telegram_bot:51 | 🔧 Initializing Telegram bot...
+2025-09-04 18:20:25 | INFO     | trading.binance_client:95 | ✅ Binance sync client connected
+2025-09-04 18:20:25 | WARNING  | trading.binance_client:121 | ⚠️ Async client creation failed, using sync only: verify_ssl, ssl_context, fingerprint and ssl parameters are mutually exclusive
+2025-09-04 18:20:26 | INFO     | trading.binance_client:129 | ✅ Binance client initialized (Testnet)
+2025-09-04 18:20:27 | INFO     | trading.binance_client:231 | ✅ Loaded info for 1467 symbols
+2025-09-04 18:20:27 | INFO     | trading.scalping_strategy:55 | 🔧 Initializing scalping strategy...
+2025-09-04 18:20:27 | INFO     | trading.scalping_strategy:81 | 📊 Loading initial market data...
+2025-09-04 18:20:41 | ERROR    | trading.binance_client:346 | Binance API error getting klines for MATICUSDT: APIError(code=-1121): Invalid symbol.
+2025-09-04 18:20:41 | ERROR    | trading.binance_client:346 | Binance API error getting klines for MATICUSDT: APIError(code=-1121): Invalid symbol.
+2025-09-04 18:20:42 | ERROR    | trading.binance_client:346 | Binance API error getting klines for MATICUSDT: APIError(code=-1121): Invalid symbol.
+2025-09-04 18:20:46 | INFO     | trading.scalping_strategy:94 | ✅ Loaded initial data for 10 symbols
+2025-09-04 18:20:46 | INFO     | trading.scalping_strategy:132 | 📈 Loaded 0 active positions
+2025-09-04 18:20:46 | INFO     | trading.scalping_strategy:72 | ✅ Scalping strategy initialized successfully
+2025-09-04 18:20:46 | ERROR    | bot.telegram_bot:100 | ❌ Failed to initialize Telegram bot: Only timezones from the pytz library are supported
+2025-09-04 18:27:42 | INFO     | utils.logger:107 | 🔧 Logging system initialized
+2025-09-04 18:27:42 | INFO     | utils.logger:108 | 📁 Log file: logs/trading_bot.log
+2025-09-04 18:27:42 | INFO     | utils.logger:109 | 📊 Log level: INFO
+2025-09-04 18:27:42 | INFO     | __main__:29 | 🚀 Starting Crypto Trading Bot...
+2025-09-04 18:27:43 | INFO     | database.db_manager:50 | ✅ Database initialized successfully
+2025-09-04 18:27:43 | INFO     | __main__:46 | ✅ Database initialized
+2025-09-04 18:27:43 | INFO     | __main__:50 | ✅ Telegram bot instance created
+2025-09-04 18:27:43 | INFO     | bot.telegram_bot:51 | 🔧 Initializing Telegram bot...
+2025-09-04 18:27:45 | INFO     | trading.binance_client:95 | ✅ Binance sync client connected
+2025-09-04 18:27:45 | WARNING  | trading.binance_client:121 | ⚠️ Async client creation failed, using sync only: verify_ssl, ssl_context, fingerprint and ssl parameters are mutually exclusive
+2025-09-04 18:27:46 | INFO     | trading.binance_client:129 | ✅ Binance client initialized (Testnet)
+2025-09-04 18:27:47 | INFO     | trading.binance_client:231 | ✅ Loaded info for 1467 symbols
+2025-09-04 18:27:47 | INFO     | trading.scalping_strategy:55 | 🔧 Initializing scalping strategy...
+2025-09-04 18:27:47 | INFO     | trading.scalping_strategy:81 | 📊 Loading initial market data...
+2025-09-04 18:27:56 | INFO     | trading.scalping_strategy:94 | ✅ Loaded initial data for 5 symbols
+2025-09-04 18:27:56 | INFO     | trading.scalping_strategy:132 | 📈 Loaded 0 active positions
+2025-09-04 18:27:56 | INFO     | trading.scalping_strategy:72 | ✅ Scalping strategy initialized successfully
+2025-09-04 18:27:56 | ERROR    | bot.telegram_bot:100 | ❌ Failed to initialize Telegram bot: Only timezones from the pytz library are supported
+2025-09-04 18:27:56 | ERROR    | __main__:54 | ❌ Failed to initialize Telegram bot
+2025-09-04 18:27:56 | INFO     | __main__:69 | 👋 Crypto Trading Bot stopped
+2025-09-04 21:24:48 | INFO     | utils.logger:107 | 🔧 Logging system initialized
+2025-09-04 21:24:48 | INFO     | utils.logger:108 | 📁 Log file: logs/trading_bot.log
+2025-09-04 21:24:48 | INFO     | utils.logger:109 | 📊 Log level: INFO
+2025-09-04 21:24:48 | INFO     | __main__:28 | 🚀 Starting Crypto Trading Bot...
+2025-09-04 21:24:48 | INFO     | database.db_manager:52 | ✅ Database initialized successfully
+2025-09-04 21:24:48 | INFO     | __main__:45 | ✅ Database initialized
+2025-09-04 21:24:48 | INFO     | __main__:49 | ✅ Telegram bot instance created
+2025-09-04 21:24:48 | INFO     | bot.telegram_bot:52 | 🔧 Initializing Telegram bot...
+2025-09-04 21:24:51 | INFO     | trading.binance_client:95 | ✅ Binance sync client connected
+2025-09-04 21:24:51 | WARNING  | trading.binance_client:121 | ⚠️ Async client creation failed, using sync only: verify_ssl, ssl_context, fingerprint and ssl parameters are mutually exclusive
+2025-09-04 21:24:52 | INFO     | trading.binance_client:129 | ✅ Binance client initialized (Testnet)
+2025-09-04 21:24:53 | INFO     | trading.binance_client:231 | ✅ Loaded info for 1467 symbols
+2025-09-04 21:24:53 | INFO     | trading.scalping_strategy:57 | 🔧 Initializing scalping strategy...
+2025-09-04 21:24:53 | INFO     | trading.scalping_strategy:83 | 📊 Loading initial market data...
+2025-09-04 21:25:03 | INFO     | trading.scalping_strategy:96 | ✅ Loaded initial data for 5 symbols
+2025-09-04 21:25:03 | INFO     | trading.scalping_strategy:134 | 📈 Loaded 0 active positions
+2025-09-04 21:25:03 | INFO     | trading.scalping_strategy:74 | ✅ Scalping strategy initialized successfully
+2025-09-04 21:25:03 | ERROR    | bot.telegram_bot:101 | ❌ Failed to initialize Telegram bot: Only timezones from the pytz library are supported
+2025-09-04 21:25:03 | ERROR    | __main__:53 | ❌ Failed to initialize Telegram bot
+2025-09-04 21:25:03 | INFO     | __main__:68 | 👋 Crypto Trading Bot stopped
+2025-09-04 21:26:49 | INFO     | utils.logger:107 | 🔧 Logging system initialized
+2025-09-04 21:26:49 | INFO     | utils.logger:108 | 📁 Log file: logs/trading_bot.log
+2025-09-04 21:26:49 | INFO     | utils.logger:109 | 📊 Log level: INFO
+2025-09-04 21:26:49 | INFO     | __main__:28 | 🚀 Starting Crypto Trading Bot...
+2025-09-04 21:26:49 | INFO     | database.db_manager:52 | ✅ Database initialized successfully
+2025-09-04 21:26:49 | INFO     | __main__:45 | ✅ Database initialized
+2025-09-04 21:26:49 | INFO     | __main__:49 | ✅ Telegram bot instance created
+2025-09-04 21:26:49 | INFO     | bot.telegram_bot:52 | 🔧 Initializing Telegram bot...
+2025-09-04 21:26:51 | INFO     | trading.binance_client:95 | ✅ Binance sync client connected
+2025-09-04 21:26:51 | WARNING  | trading.binance_client:121 | ⚠️ Async client creation failed, using sync only: verify_ssl, ssl_context, fingerprint and ssl parameters are mutually exclusive
+2025-09-04 21:26:52 | INFO     | trading.binance_client:129 | ✅ Binance client initialized (Testnet)
+2025-09-04 21:26:54 | INFO     | trading.binance_client:231 | ✅ Loaded info for 1467 symbols
+2025-09-04 21:26:54 | INFO     | trading.scalping_strategy:57 | 🔧 Initializing scalping strategy...
+2025-09-04 21:26:54 | INFO     | trading.scalping_strategy:83 | 📊 Loading initial market data...
+2025-09-04 21:27:02 | INFO     | trading.scalping_strategy:96 | ✅ Loaded initial data for 5 symbols
+2025-09-04 21:27:02 | INFO     | trading.scalping_strategy:134 | 📈 Loaded 0 active positions
+2025-09-04 21:27:02 | INFO     | trading.scalping_strategy:74 | ✅ Scalping strategy initialized successfully
+2025-09-04 21:27:02 | ERROR    | bot.telegram_bot:101 | ❌ Failed to initialize Telegram bot: Only timezones from the pytz library are supported
+2025-09-04 21:27:02 | ERROR    | __main__:53 | ❌ Failed to initialize Telegram bot
+2025-09-04 21:27:02 | INFO     | __main__:68 | 👋 Crypto Trading Bot stopped
